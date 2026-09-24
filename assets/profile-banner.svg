@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Aitor Angulo Salas</title>
+  <desc id="description">Ingeniería de software con intención. Full-stack, móvil y producto.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10172a"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#66e2d1"/>
+      <stop offset="1" stop-color="#8da9ff"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#40516b" stroke-opacity=".18" stroke-width="1"/>
+    </pattern>
+    <clipPath id="rounded">
+      <rect width="1200" height="360" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1200" height="360" fill="url(#background)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <path d="M0 0H1200V4H0Z" fill="url(#accent)"/>
+
+    <g fill="none" stroke="#79d9d5" stroke-width="1.5" opacity=".6">
+      <circle cx="1002" cy="183" r="124"/>
+      <circle cx="1002" cy="183" r="91" opacity=".7"/>
+      <circle cx="1002" cy="183" r="58" opacity=".5"/>
+      <path d="M810 183h385M1002 25v316" opacity=".3"/>
+      <path d="M900 100l204 166M894 269l211-173" opacity=".35"/>
+    </g>
+    <circle cx="1002" cy="183" r="18" fill="#66e2d1"/>
+    <circle cx="1002" cy="183" r="7" fill="#10172a"/>
+    <circle cx="1100" cy="106" r="5" fill="#8da9ff"/>
+    <circle cx="894" cy="269" r="5" fill="#66e2d1"/>
+    <path d="M822 304h290" stroke="url(#accent)" stroke-width="2" opacity=".75"/>
+    <text x="822" y="328" fill="#8ca7b6" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="3">BUILD • REFINE • SHIP</text>
+
+    <rect x="68" y="58" width="238" height="30" rx="15" fill="#182a3b" stroke="#2c5a60"/>
+    <circle cx="87" cy="73" r="4" fill="#66e2d1"/>
+    <text x="101" y="78" fill="#a8e8df" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1.5">SOFTWARE ENGINEER</text>
+
+    <text x="66" y="162" fill="#f4f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="65" font-weight="700" letter-spacing="-2">Aitor Angulo Salas</text>
+    <rect x="68" y="183" width="74" height="4" rx="2" fill="url(#accent)"/>
+    <text x="68" y="234" fill="#b8ccdb" font-family="Segoe UI, Arial, sans-serif" font-size="24">Ingeniería de software con intención.</text>
+    <text x="68" y="285" fill="#8ca7b6" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="1.2">BACKEND  /  FRONTEND  /  MOBILE  /  DEVOPS</text>
+  </g>
+</svg>
