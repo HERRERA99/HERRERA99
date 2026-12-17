@@ -78,9 +78,13 @@ Soy ingeniero informático de Cantabria. Me gusta convertir problemas complejos 
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/HERRERA99/filmify"><img src="./assets/projects/filmify.svg" alt="Filmify" width="50%" /></a>
+    <td width="50%" align="center">
+      <a href="https://github.com/HERRERA99/filmify"><img src="./assets/projects/filmify.svg" alt="Filmify" width="100%" /></a>
       <br /><sub><a href="https://github.com/HERRERA99/filmify">Repositorio</a> · <a href="https://filmify-jet.vercel.app/">Demo</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/HERRERA99/titanic-survivability-model"><img src="./assets/projects/titanic.svg" alt="Titanic Survivability" width="100%" /></a>
+      <br /><sub><a href="https://github.com/HERRERA99/titanic-survivability-model">Repositorio</a> · <a href="https://herrera99-titanic-survivability-model-streamlit-appapp-eunll3.streamlit.app/">Demo</a></sub>
     </td>
   </tr>
 </table>
