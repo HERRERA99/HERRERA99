@@ -23,16 +23,6 @@ Soy ingeniero informático de Cantabria. Me gusta convertir problemas complejos 
 
 > 🔴 **Mira mi trabajo en vivo:** todo lo que hago, reunido en mi portafolio → **[aitor-angulo-salas.vercel.app](https://aitor-angulo-salas.vercel.app/)**
 
-```text
-  IDEA  ──→  DISEÑO  ──→  CÓDIGO  ──→  PRODUCTO
-             claridad      detalle       personas
-```
-
-### Ahora mismo
-
-- ⏱️ Puliendo **Chambapp**, mi gestor de tiempo y fichajes conectado a Odoo.
-- 🏎️ Construyendo **OpenPedal** en Rust para los que corremos en simulador.
-- 📺 Arrancando **HerreraTV**, un reproductor IPTV nativo con Tauri.
 
 ### Stack
 
@@ -64,31 +54,36 @@ Soy ingeniero informático de Cantabria. Me gusta convertir problemas complejos 
 | **Escritorio y sistemas** | Rust · Tauri · Slint |
 | **Entrega** | Docker · Git · CI/CD · Vercel |
 
-### 🔴 Lo más nuevo
+### Proyectos
 
-| Proyecto | Qué encontrarás | Tecnologías |
-| :--- | :--- | :--- |
-| **[Chambapp](https://github.com/HERRERA99/Chambapp)** · [Demo](https://chambapp-tracker.vercel.app) | Control de tiempo, fichajes y partes de horas para Odoo, en la nube o 100 % local con Docker. Incluye extensión de navegador y servidor MCP. | React 19 · TypeScript · PostgreSQL · Supabase · Docker |
-| **[OpenPedal](https://github.com/HERRERA99/OpenPedal)** · [Web](https://herrera99.github.io/OpenPedal/) | App open source para Windows que detecta, calibra y ajusta curvas y zonas muertas de pedales de simracing. | Rust · Slint · vJoy |
-| **[HerreraTV](https://github.com/HERRERA99/HerreraTV)** · *en desarrollo* | Reproductor IPTV para Windows al estilo de las plataformas de streaming, centrado en calidad de imagen, bajo consumo y envío a la tele por DLNA. | Rust · Tauri 2 · React · libmpv |
-| **[ModoCarreraHub](https://github.com/HERRERA99/ModoCarreraHub)** | Gestor de plantillas para el modo carrera de EA Sports FC: tu once sobre el campo, sin cuentas ni servidores. | JavaScript · HTML · CSS |
-| **[Portafolio](https://github.com/HERRERA99/Portafolio)** · [Web](https://aitor-angulo-salas.vercel.app/) | Mi portafolio personal, desplegado en Vercel. | React · Vite |
-
-### Proyectos destacados
-
-| Proyecto | Qué encontrarás | Tecnologías |
-| :--- | :--- | :--- |
-| **[TrackFit](https://github.com/HERRERA99/TFG-AppTrackActividades)** | App social para registrar actividades, seguir el progreso y conectar con otras personas. | Kotlin · Jetpack Compose · Firebase |
-| **[Filmify](https://github.com/HERRERA99/filmify)** · [Demo](https://filmify-jet.vercel.app/) | Una experiencia para descubrir películas y series. | React · Vite · GSAP |
-| **[Weather App](https://github.com/HERRERA99/WeatherAPP)** | El tiempo, en una app Android clara y rápida. | Kotlin · Material Design · Open-Meteo |
-| **[Titanic Survivability](https://github.com/HERRERA99/titanic-survivability-model)** · [Demo](https://herrera99-titanic-survivability-model-streamlit-appapp-eunll3.streamlit.app/) | Predicciones interactivas de supervivencia a partir de datos históricos. | Python · Random Forest · Streamlit |
-| **[Arduino](https://github.com/HERRERA99/arduino)** | Prácticas de electrónica con Arduino Uno: señales con LED, PWM y un detector de distancia con zumbador. | C++ · Arduino |
-
-<details>
-  <summary><b>Un poco más allá del código</b></summary>
-  <br />
-  También disfruto de los videojuegos, el ciclismo, el simracing y crear experiencias interactivas. A veces eso significa construir software; otras, cacharrear con electrónica, explorar ideas nuevas y aprender por el camino.
-</details>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/HERRERA99/Chambapp"><img src="./assets/projects/chambapp.svg" alt="Chambapp" width="100%" /></a>
+      <br /><sub><a href="https://github.com/HERRERA99/Chambapp">Repositorio</a> · <a href="https://chambapp-tracker.vercel.app">Demo</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/HERRERA99/OpenPedal"><img src="./assets/projects/openpedal.svg" alt="OpenPedal" width="100%" /></a>
+      <br /><sub><a href="https://github.com/HERRERA99/OpenPedal">Repositorio</a> · <a href="https://herrera99.github.io/OpenPedal/">Web</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/HERRERA99/HerreraTV"><img src="./assets/projects/herreratv.svg" alt="HerreraTV" width="100%" /></a>
+      <br /><sub><a href="https://github.com/HERRERA99/HerreraTV">Repositorio</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/HERRERA99/TFG-AppTrackActividades"><img src="./assets/projects/trackfit.svg" alt="TrackFit" width="100%" /></a>
+      <br /><sub><a href="https://github.com/HERRERA99/TFG-AppTrackActividades">Repositorio</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/HERRERA99/filmify"><img src="./assets/projects/filmify.svg" alt="Filmify" width="50%" /></a>
+      <br /><sub><a href="https://github.com/HERRERA99/filmify">Repositorio</a> · <a href="https://filmify-jet.vercel.app/">Demo</a></sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 

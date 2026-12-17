@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="t d">
+  <title id="t">TrackFit</title>
+  <desc id="d">App social para registrar actividades, seguir tu progreso y conectar con otras personas.</desc>
+  <style>
+    .sans { font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", Consolas, Menlo, monospace; }
+    .live { animation: live 2s ease-in-out infinite; }
+    .rise { animation: rise .9s cubic-bezier(.2,.8,.2,1) both; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .3s; } .d3 { animation-delay: .45s; }
+    @keyframes live { 50% { opacity: .25; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes dash { to { stroke-dashoffset: 0; } }
+    @keyframes float { 50% { transform: translateY(-6px); } }
+    
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16060a"/><stop offset=".55" stop-color="#0b0b0c"/><stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b4a"/><stop offset="1" stop-color="#9f0d1c"/>
+    </linearGradient>
+    <linearGradient id="redv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff3b4a"/><stop offset="1" stop-color="#9f0d1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e11d2e" stop-opacity=".45"/><stop offset=".6" stop-color="#e11d2e" stop-opacity=".07"/><stop offset="1" stop-color="#e11d2e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#3d1117" stroke-opacity=".5"/>
+    </pattern>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ff3b4a" fill-opacity=".12"/>
+    </pattern>
+    <clipPath id="card"><rect width="800" height="440" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="800" height="440" fill="url(#bg)"/>
+    <rect width="800" height="440" fill="url(#grid)"/>
+    <rect x="480" width="320" height="440" fill="url(#dots)"/>
+    <circle cx="630" cy="215" r="210" fill="url(#glow)"/>
+    <rect width="800" height="4" fill="url(#red)"/>
+    <rect x="1" y="1" width="798" height="438" rx="21" fill="none" stroke="#e11d2e" stroke-opacity=".28" stroke-width="2"/>
+    <g class="rise">
+      <rect x="48" y="44" width="287" height="28" rx="14" fill="#1c090c" stroke="#6b111b"/>
+      <circle cx="66" cy="58" r="4" fill="#ff3b4a" class="live"/>
+      <text x="78" y="63" class="sans" fill="#ffb3b9" font-size="12" font-weight="600" letter-spacing="1.5">DEPORTE · ANDROID · SOCIAL</text>
+    </g>
+    <g class="rise d1">
+      <text x="46" y="140" class="sans" font-size="54" font-weight="800" fill="#f5f5f5" letter-spacing="-1">TrackFit</text>
+      <rect x="48" y="160" width="64" height="4" rx="2" fill="url(#red)"/>
+    </g>
+    <g class="rise d2">
+      <text x="48" y="202" class="sans" font-size="17" fill="#c9b7b9">App social para registrar actividades,</text>
+      <text x="48" y="228" class="sans" font-size="17" fill="#c9b7b9">seguir tu progreso y conectar con otras</text>
+      <text x="48" y="254" class="sans" font-size="17" fill="#c9b7b9">personas.</text>
+    </g>
+    <g class="rise d3">
+      <rect x="48" y="364" width="71" height="28" rx="14" fill="#140709" stroke="#5a0f18"/><text x="83.5" y="382.5" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#f1d5d8">Kotlin</text>
+      <rect x="127" y="364" width="140" height="28" rx="14" fill="#140709" stroke="#5a0f18"/><text x="197.0" y="382.5" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#f1d5d8">Jetpack Compose</text>
+      <rect x="275" y="364" width="86" height="28" rx="14" fill="#140709" stroke="#5a0f18"/><text x="318.0" y="382.5" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#f1d5d8">Firebase</text>
+    </g>
+    <!-- Mapa -->
+    <rect x="496" y="62" width="268" height="226" rx="16" fill="#0b0b0c" fill-opacity=".9" stroke="#3d1117" stroke-width="2"/>
+    <g stroke="#2a0c11" stroke-width="10" fill="none" stroke-linecap="round">
+      <path d="M496 180 Q600 160 764 200"/>
+      <path d="M600 62 Q590 170 640 288"/>
+    </g>
+    <path d="M528 250 C548 200 520 170 560 140 S630 150 640 110 S700 80 720 130 S690 200 730 230" fill="none" stroke="#5a0f18" stroke-width="6" stroke-linecap="round"/>
+    <path d="M528 250 C548 200 520 170 560 140 S630 150 640 110 S700 80 720 130 S690 200 730 230" fill="none" stroke="url(#red)" stroke-width="4.5" stroke-linecap="round"
+      stroke-dasharray="560" stroke-dashoffset="560" style="animation:dash 2.4s .3s cubic-bezier(.3,.7,.2,1) forwards"/>
+    <circle cx="528" cy="250" r="7" fill="#0b0b0c" stroke="#f5f5f5" stroke-width="3"/>
+    <circle cx="730" cy="230" r="12" fill="#ff3b4a" fill-opacity=".25" class="live"/>
+    <circle cx="730" cy="230" r="6" fill="#ff3b4a"/>
+    <g transform="translate(512 78)">
+      <rect width="96" height="26" rx="13" fill="#140709" stroke="#5a0f18"/>
+      <text x="48" y="17.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#f5f5f5">12,4 km</text>
+    </g>
+    <!-- Estadísticas -->
+    <g transform="translate(496 304)">
+      <rect width="268" height="94" rx="14" fill="#140709" stroke="#5a0f18"/>
+      <text x="16" y="24" class="sans" font-size="11" font-weight="700" fill="#ffb3b9" letter-spacing="1.2">♥ 148 PPM</text>
+      <text x="252" y="24" text-anchor="end" class="mono" font-size="11" fill="#f5f5f5">5:02 /km</text>
+      <path d="M0 30 L40 30 L52 30 L60 8 L70 50 L80 18 L88 30 L130 30 L142 30 L150 6 L160 52 L170 20 L178 30 L236 30" transform="translate(16 38)" fill="none" stroke="#ff3b4a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"
+        stroke-dasharray="420" stroke-dashoffset="420" style="animation:dash 2s .8s linear forwards"/>
+    </g>
+  </g>
+</svg>
